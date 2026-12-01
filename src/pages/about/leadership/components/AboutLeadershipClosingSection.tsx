@@ -1,6 +1,8 @@
-import SectionPlaceholder from '../../../../components/ui/SectionPlaceholder'
-import { closingData } from '../data/closing.data'
+import PageCta from '../../../../components/ui/PageCta'
+import { aboutData } from '../../data/about.data'
 
 export default function AboutLeadershipClosingSection() {
-  return <SectionPlaceholder data={closingData} />
+  const { id, heading, paragraphs, links } = aboutData.leadership.closing
+
+  return <PageCta id={id} heading={heading} paragraphs={paragraphs} links={links} />
 }

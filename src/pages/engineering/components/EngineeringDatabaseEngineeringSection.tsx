@@ -1,6 +1,6 @@
-import SectionPlaceholder from '../../../components/ui/SectionPlaceholder'
-import { databaseEngineeringData } from '../data/databaseEngineering.data'
+import AreaSection from './AreaSection'
+import { engineeringData } from '../data/engineering.data'
 
 export default function EngineeringDatabaseEngineeringSection() {
-  return <SectionPlaceholder data={databaseEngineeringData} />
+  return <AreaSection area={engineeringData.areas[2]} />
 }

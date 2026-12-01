@@ -1,5 +1,5 @@
-import PageHeader from '../../../components/ui/PageHeader'
-import { pageMeta } from './data/page.meta'
+import PageNav from '../../../components/ui/PageNav'
+import { aboutData } from '../data/about.data'
 import AboutJourneyOpeningSection from './components/AboutJourneyOpeningSection'
 import AboutJourneyJourneyTimelineSection from './components/AboutJourneyJourneyTimelineSection'
 import AboutJourneyProjectsThatShapedMyJourneySection from './components/AboutJourneyProjectsThatShapedMyJourneySection'
@@ -9,12 +9,12 @@ import AboutJourneyWhatSNextSection from './components/AboutJourneyWhatSNextSect
 export default function AboutJourneyPage() {
   return (
     <>
-      <PageHeader meta={pageMeta} />
       <AboutJourneyOpeningSection />
       <AboutJourneyJourneyTimelineSection />
       <AboutJourneyProjectsThatShapedMyJourneySection />
       <AboutJourneyThingsILearnedByBuildingSection />
       <AboutJourneyWhatSNextSection />
+      <PageNav {...aboutData.nav.journey} />
     </>
   )
 }

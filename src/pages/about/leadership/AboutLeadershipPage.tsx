@@ -1,5 +1,5 @@
-import PageHeader from '../../../components/ui/PageHeader'
-import { pageMeta } from './data/page.meta'
+import PageNav from '../../../components/ui/PageNav'
+import { aboutData } from '../data/about.data'
 import AboutLeadershipOpeningSection from './components/AboutLeadershipOpeningSection'
 import AboutLeadershipMyApproachToOwnershipSection from './components/AboutLeadershipMyApproachToOwnershipSection'
 import AboutLeadershipFeaturedLeadershipKCGGRSSection from './components/AboutLeadershipFeaturedLeadershipKCGGRSSection'
@@ -13,7 +13,6 @@ import AboutLeadershipClosingSection from './components/AboutLeadershipClosingSe
 export default function AboutLeadershipPage() {
   return (
     <>
-      <PageHeader meta={pageMeta} />
       <AboutLeadershipOpeningSection />
       <AboutLeadershipMyApproachToOwnershipSection />
       <AboutLeadershipFeaturedLeadershipKCGGRSSection />
@@ -23,6 +22,7 @@ export default function AboutLeadershipPage() {
       <AboutLeadershipOtherProjectExperiencesSection />
       <AboutLeadershipWhatLeadershipHasTaughtMeSection />
       <AboutLeadershipClosingSection />
+      <PageNav {...aboutData.nav.leadership} />
     </>
   )
 }

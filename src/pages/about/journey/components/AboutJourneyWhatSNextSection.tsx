@@ -1,6 +1,8 @@
-import SectionPlaceholder from '../../../../components/ui/SectionPlaceholder'
-import { whatSNextData } from '../data/whatSNext.data'
+import PageCta from '../../../../components/ui/PageCta'
+import { aboutData } from '../../data/about.data'
 
 export default function AboutJourneyWhatSNextSection() {
-  return <SectionPlaceholder data={whatSNextData} />
+  const { id, eyebrow, heading, paragraphs, links } = aboutData.journey.next
+
+  return <PageCta id={id} eyebrow={eyebrow} heading={heading} paragraphs={paragraphs} links={links} />
 }

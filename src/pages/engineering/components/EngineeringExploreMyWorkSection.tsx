@@ -1,6 +1,18 @@
-import SectionPlaceholder from '../../../components/ui/SectionPlaceholder'
-import { exploreMyWorkData } from '../data/exploreMyWork.data'
+import PageCta from '../../../components/ui/PageCta'
+import { engineeringData } from '../data/engineering.data'
 
 export default function EngineeringExploreMyWorkSection() {
-  return <SectionPlaceholder data={exploreMyWorkData} />
+  const { id, eyebrow, heading, paragraphs, links } = engineeringData.explore
+
+  return (
+    <div id={id} className="scroll-mt-20">
+      <PageCta
+        id={`${id}-cta`}
+        eyebrow={eyebrow}
+        heading={heading}
+        paragraphs={paragraphs}
+        links={links}
+      />
+    </div>
+  )
 }

@@ -1,6 +1,8 @@
-import SectionPlaceholder from '../../../components/ui/SectionPlaceholder'
-import { pageEndingData } from '../data/pageEnding.data'
+import PageCta from '../../../components/ui/PageCta'
+import { aboutData } from '../data/about.data'
 
 export default function AboutPageEndingSection() {
-  return <SectionPlaceholder data={pageEndingData} />
+  const { id, heading, paragraphs, links } = aboutData.me.ending
+
+  return <PageCta id={id} heading={heading} paragraphs={paragraphs} links={links} />
 }

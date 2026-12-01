@@ -1,5 +1,4 @@
-import PageHeader from '../../components/ui/PageHeader'
-import { pageMeta } from './data/page.meta'
+import SectionRail from './components/SectionRail'
 import EngineeringHeroSection from './components/EngineeringHeroSection'
 import EngineeringFrontendEngineeringSection from './components/EngineeringFrontendEngineeringSection'
 import EngineeringBackendEngineeringSection from './components/EngineeringBackendEngineeringSection'
@@ -14,7 +13,7 @@ import EngineeringExploreMyWorkSection from './components/EngineeringExploreMyWo
 export default function EngineeringPage() {
   return (
     <>
-      <PageHeader meta={pageMeta} />
+      <SectionRail />
       <EngineeringHeroSection />
       <EngineeringFrontendEngineeringSection />
       <EngineeringBackendEngineeringSection />

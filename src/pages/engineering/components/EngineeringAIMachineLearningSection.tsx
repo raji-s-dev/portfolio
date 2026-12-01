@@ -1,6 +1,6 @@
-import SectionPlaceholder from '../../../components/ui/SectionPlaceholder'
-import { aIMachineLearningData } from '../data/aIMachineLearning.data'
+import AreaSection from './AreaSection'
+import { engineeringData } from '../data/engineering.data'
 
 export default function EngineeringAIMachineLearningSection() {
-  return <SectionPlaceholder data={aIMachineLearningData} />
+  return <AreaSection area={engineeringData.areas[3]} />
 }
