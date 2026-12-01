@@ -1,0 +1,27 @@
+export const ROUTES = {
+  home: '/',
+  about: '/about',
+  aboutJourney: '/about/journey',
+  aboutLeadership: '/about/leadership',
+  projects: '/projects',
+  projectKcgGrs: '/projects/kcg-grs',
+  projectBusbro: '/projects/busbro',
+  projectGpamate: '/projects/gpamate',
+  projectTymer: '/projects/tymer',
+  projectPolicybot: '/projects/policybot',
+  projectIcd10: '/projects/icd10-classification',
+  projectBlind: '/projects/blind',
+  projectLabs: '/projects/labs',
+  engineering: '/engineering',
+  experience: '/experience',
+  achievements: '/achievements',
+  achievementsHackathons: '/achievements/hackathons',
+  achievementsCertifications: '/achievements/certifications',
+  activity: '/activity',
+  activityGithub: '/activity/github',
+  activityLeetcode: '/activity/leetcode',
+  activityLinkedin: '/activity/linkedin',
+  contact: '/contact',
+} as const
+
+export type RouteKey = keyof typeof ROUTES
