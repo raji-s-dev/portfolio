@@ -1,17 +1,24 @@
-import PageHeader from '../../components/ui/PageHeader'
-import { pageMeta } from './data/page.meta'
+import { useState } from 'react'
+import ProjectsClosingSection from './components/ProjectsClosingSection'
+import ProjectsFeaturedProjectsSection from './components/ProjectsFeaturedProjectsSection'
 import ProjectsIntroductionSection from './components/ProjectsIntroductionSection'
 import ProjectsProjectCategoriesSection from './components/ProjectsProjectCategoriesSection'
-import ProjectsFeaturedProjectsSection from './components/ProjectsFeaturedProjectsSection'
-import ProjectsClosingSection from './components/ProjectsClosingSection'
+import type { ProjectCategoryId } from './types/project.types'
 
 export default function ProjectsPage() {
+  const [activeCategory, setActiveCategory] = useState<ProjectCategoryId>('all')
+
   return (
     <>
-      <PageHeader meta={pageMeta} />
       <ProjectsIntroductionSection />
-      <ProjectsProjectCategoriesSection />
-      <ProjectsFeaturedProjectsSection />
+      <ProjectsProjectCategoriesSection
+        activeCategory={activeCategory}
+        onSelectCategory={setActiveCategory}
+      />
+      <ProjectsFeaturedProjectsSection
+        activeCategory={activeCategory}
+        onSelectCategory={setActiveCategory}
+      />
       <ProjectsClosingSection />
     </>
   )
